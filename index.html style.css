@@ -25,3 +25,29 @@
 
 </body>
 </html>
+body {
+  margin: 0;
+  font-family: Arial;
+  text-align: center;
+  background: #0f172a;
+  color: white;
+}
+
+header {
+  background: #111827;
+  padding: 20px;
+}
+
+section {
+  padding: 50px 20px;
+}
+
+a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #22c55e;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
